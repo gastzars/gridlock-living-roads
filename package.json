@@ -1,0 +1,1 @@
+{"name":"gridlock-living-roads","version":"1.0.0","private":true,"description":"A self-contained procedural native WebGPU / WebGL2 traffic engineering game","scripts":{"build":"node build.mjs","test":"node --test tests/*.test.js","serve":"python3 -m http.server 8765 --bind 127.0.0.1"},"devDependencies":{"esbuild":"0.28.2"}}
